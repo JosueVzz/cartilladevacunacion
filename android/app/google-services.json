@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1048930094358",
+    "project_id": "cartilla-de-vacunacion-dad2f",
+    "storage_bucket": "cartilla-de-vacunacion-dad2f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1048930094358:android:7b6289ce10d66321ef1437",
+        "android_client_info": {
+          "package_name": "com.cartilla"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD1PFNs4TYQo7zmPWHR_m2uK7N5aV-l_1I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
